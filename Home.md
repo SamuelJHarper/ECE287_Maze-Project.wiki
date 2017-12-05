@@ -1,1 +1,5 @@
-Welcome to the ECE287_Maze-Project wiki!
+# ECE287 Final Project - Maze Game
+## Introduction
+This project was designed for the final project in ECE287 Digital Design in the Fall semester of 2017 at Miami University by Samuel Harper. The project is designed in VHDL to be implemented on a DE2 or DE2-115 board (or equivalent board) that uses aspects of digital design including: FSMs, combinational logic, and arithmetic operations. Specifically, a maze game was designed where a player is able to move the character up and down on the map utilizing four buttons (up, down, left, right). The goal of the game is for the player to make it to the green dot. 
+
+This project included design of combinational logic and arithmetic operations to design the maze map. A java script was developed to automate the tedious process of writing out the repetitive logic. The game implements player and environment collision, so that when a player activates one of the direction movement inputs, the player does not move if there is an obstacle. Lastly, the project utilizes a display via VGA connection. The bare bone VHDL code utilized for displaying the graphics was found from an online source and is cited at the end in the reference section.
