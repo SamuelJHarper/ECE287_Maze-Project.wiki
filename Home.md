@@ -1,4 +1,5 @@
 # ECE287 Final Project - Maze Game
+by Samuel Harper
 ## Introduction
 This project was designed for the final project in ECE287 Digital Design in the Fall semester of 2017 at Miami University by Samuel Harper. The project is designed in VHDL to be implemented on a DE2 or DE2-115 board (or equivalent board) that uses aspects of digital design including: FSMs, combinational logic, and arithmetic operations. Specifically, a maze game was designed where a player is able to move the character up and down on the map utilizing four buttons (up, down, left, right). The goal of the game is for the player to make it to the green square. 
 
